@@ -1,0 +1,15 @@
+bin/
+obj/
+**/bin/
+**/obj/
+.git/
+.gitignore
+.vscode/
+*.user
+*.suo
+*.swp
+*.env
+*.env.*
+Dockerfile*
+README*
+TODO.md
